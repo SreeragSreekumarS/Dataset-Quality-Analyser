@@ -1,0 +1,1172 @@
+{
+  "dataset_id": 12,
+  "generated_at": "20260624_065350",
+  "metrics": {
+    "total_annotations": 139,
+    "validation_errors": 0,
+    "validation_warnings": 0,
+    "benchmark_matches": 78,
+    "benchmark_reviews": 61,
+    "average_iou": 0.7863088166378167,
+    "class_distribution": {
+      "22": 1,
+      "25": 1,
+      "0": 32,
+      "3": 2,
+      "36": 3,
+      "43": 5,
+      "69": 1,
+      "68": 1,
+      "73": 16,
+      "23": 5,
+      "39": 3,
+      "60": 3,
+      "46": 1,
+      "48": 1,
+      "14": 8,
+      "6": 1,
+      "11": 1,
+      "34": 1,
+      "29": 3,
+      "50": 3,
+      "16": 1,
+      "56": 1,
+      "53": 1,
+      "41": 4,
+      "42": 1,
+      "38": 2,
+      "32": 2,
+      "2": 4,
+      "35": 1,
+      "59": 1,
+      "44": 2,
+      "51": 10,
+      "45": 2,
+      "20": 7,
+      "1": 2,
+      "5": 1,
+      "62": 1,
+      "77": 2,
+      "64": 1,
+      "15": 1
+    }
+  },
+  "issues": [],
+  "comparisons": [
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000034.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000034.jpg",
+      "class_id": 22,
+      "iou_score": 0.9670185540147496,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000036.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000036.jpg",
+      "class_id": 25,
+      "iou_score": 0.8979251028546231,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000036.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000036.jpg",
+      "class_id": 0,
+      "iou_score": 0.9088003278425288,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000073.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000073.jpg",
+      "class_id": 3,
+      "iou_score": 0.959960229956924,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000073.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000073.jpg",
+      "class_id": 3,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 0,
+      "iou_score": 0.5762625270981221,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 0,
+      "iou_score": 0.9614533549744004,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 36,
+      "iou_score": 0.7481419364746322,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 36,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 0,
+      "iou_score": 0.9507037968905406,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 0,
+      "iou_score": 0.7397896340748311,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 36,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000077.txt",
+      "line_number": 8,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000077.jpg",
+      "class_id": 0,
+      "iou_score": 0.3723644045551925,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 43,
+      "iou_score": 0.7901982288393165,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 43,
+      "iou_score": 0.9511020783127254,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 43,
+      "iou_score": 0.9428723111449546,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 43,
+      "iou_score": 0.7890394551389648,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 43,
+      "iou_score": 0.7668944423819486,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 69,
+      "iou_score": 0.9464714915305155,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 68,
+      "iou_score": 0.9371323147634342,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 8,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 9,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 73,
+      "iou_score": 0.0671030982483489,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000089.txt",
+      "line_number": 10,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000089.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000136.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000136.jpg",
+      "class_id": 0,
+      "iou_score": 0.7040813331622595,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000136.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000136.jpg",
+      "class_id": 0,
+      "iou_score": 0.3489040203420337,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000136.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000136.jpg",
+      "class_id": 23,
+      "iou_score": 0.880690463017841,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000136.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000136.jpg",
+      "class_id": 23,
+      "iou_score": 0.9456305211431275,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000142.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000142.jpg",
+      "class_id": 39,
+      "iou_score": 0.951884452256104,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000142.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000142.jpg",
+      "class_id": 60,
+      "iou_score": 0.35775029709059825,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000142.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000142.jpg",
+      "class_id": 46,
+      "iou_score": 0.16598380191983808,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000142.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000142.jpg",
+      "class_id": 48,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.5754561927367604,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.9419820563713928,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.8900024060558726,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.7140496466105429,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000143.txt",
+      "line_number": 8,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000143.jpg",
+      "class_id": 14,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000144.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000144.jpg",
+      "class_id": 23,
+      "iou_score": 0.9194367274737942,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000144.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000144.jpg",
+      "class_id": 23,
+      "iou_score": 0.8771881256389832,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000144.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000144.jpg",
+      "class_id": 23,
+      "iou_score": 0.7699049215103755,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000151.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000151.jpg",
+      "class_id": 0,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000151.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000151.jpg",
+      "class_id": 6,
+      "iou_score": 0.9191582879507747,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000151.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000151.jpg",
+      "class_id": 11,
+      "iou_score": 0.8227916887617808,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000192.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000192.jpg",
+      "class_id": 0,
+      "iou_score": 0.9507883911489337,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000192.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000192.jpg",
+      "class_id": 0,
+      "iou_score": 0.9709473973069822,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000192.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000192.jpg",
+      "class_id": 0,
+      "iou_score": 0.9210200360279739,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000192.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000192.jpg",
+      "class_id": 0,
+      "iou_score": 0.9533117562471118,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000192.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000192.jpg",
+      "class_id": 34,
+      "iou_score": 0.7398485289590057,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000322.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000322.jpg",
+      "class_id": 0,
+      "iou_score": 0.8004452018428828,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000322.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000322.jpg",
+      "class_id": 29,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000370.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000370.jpg",
+      "class_id": 0,
+      "iou_score": 0.9636490009815659,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000370.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000370.jpg",
+      "class_id": 50,
+      "iou_score": 0.9389807325481278,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000394.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000394.jpg",
+      "class_id": 16,
+      "iou_score": 0.9760620929357313,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000394.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000394.jpg",
+      "class_id": 29,
+      "iou_score": 0.9881972180873974,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000397.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000397.jpg",
+      "class_id": 56,
+      "iou_score": 0.6013794179593688,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000397.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000397.jpg",
+      "class_id": 53,
+      "iou_score": 0.934423728054202,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000397.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000397.jpg",
+      "class_id": 41,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000397.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000397.jpg",
+      "class_id": 41,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000397.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000397.jpg",
+      "class_id": 42,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000397.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000397.jpg",
+      "class_id": 60,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000397.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000397.jpg",
+      "class_id": 0,
+      "iou_score": 0.9763646817849666,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000419.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000419.jpg",
+      "class_id": 0,
+      "iou_score": 0.8721157337719518,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000419.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000419.jpg",
+      "class_id": 38,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000419.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000419.jpg",
+      "class_id": 32,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000419.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000419.jpg",
+      "class_id": 0,
+      "iou_score": 0.6338377057876088,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000419.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000419.jpg",
+      "class_id": 2,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000419.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000419.jpg",
+      "class_id": 2,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000419.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000419.jpg",
+      "class_id": 2,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000431.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000431.jpg",
+      "class_id": 32,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000431.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000431.jpg",
+      "class_id": 0,
+      "iou_score": 0.9667075213051254,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000431.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000431.jpg",
+      "class_id": 38,
+      "iou_score": 0.8784551506480567,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000474.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000474.jpg",
+      "class_id": 0,
+      "iou_score": 0.8953324526866762,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000474.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000474.jpg",
+      "class_id": 35,
+      "iou_score": 0.8711187654767196,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000514.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000514.jpg",
+      "class_id": 59,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 44,
+      "iou_score": 0.6829398500585688,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 50,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 50,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.8891733234751388,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.904231219778355,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.8387086911778732,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 8,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.02372907135781115,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 9,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.8670253573575653,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 10,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 45,
+      "iou_score": 0.9530109883656798,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 11,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.020997806388934177,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 12,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 13,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000584.txt",
+      "line_number": 14,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000584.jpg",
+      "class_id": 51,
+      "iou_score": 0.07300297919227688,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000597.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000597.jpg",
+      "class_id": 20,
+      "iou_score": 0.8811485762295159,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000597.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000597.jpg",
+      "class_id": 20,
+      "iou_score": 0.9399102490118024,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000597.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000597.jpg",
+      "class_id": 20,
+      "iou_score": 0.9242514948304975,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000597.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000597.jpg",
+      "class_id": 20,
+      "iou_score": 0.8454976703110997,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000597.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000597.jpg",
+      "class_id": 20,
+      "iou_score": 0.8007574672114834,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000597.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000597.jpg",
+      "class_id": 20,
+      "iou_score": 0.8123226126552762,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000597.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000597.jpg",
+      "class_id": 20,
+      "iou_score": 0.9055469684244581,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000605.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000605.jpg",
+      "class_id": 60,
+      "iou_score": 0.9860164906362058,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000605.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000605.jpg",
+      "class_id": 41,
+      "iou_score": 0.8970972079356422,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000605.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000605.jpg",
+      "class_id": 44,
+      "iou_score": 0.6406050388677691,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000605.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000605.jpg",
+      "class_id": 41,
+      "iou_score": 0.9726537385728805,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000625.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000625.jpg",
+      "class_id": 0,
+      "iou_score": 0.9500250617055847,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000625.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000625.jpg",
+      "class_id": 0,
+      "iou_score": 0.9341670100333334,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000625.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000625.jpg",
+      "class_id": 0,
+      "iou_score": 0.9851723532920325,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000625.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000625.jpg",
+      "class_id": 29,
+      "iou_score": 0.9044866405573472,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 1,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 1,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 5,
+      "iou_score": 0.9617393805989702,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.1800300430659042,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.6293914711966073,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.25903125963099166,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.0066569466148757965,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 8,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 9,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 10,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 11,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000641.txt",
+      "line_number": 12,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000641.jpg",
+      "class_id": 0,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 62,
+      "iou_score": 0.9424494066433294,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 39,
+      "iou_score": 0.975001568955782,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 3,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 4,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 5,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 6,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 7,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 8,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 9,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 10,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 11,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 12,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 77,
+      "iou_score": 0.8866038878074318,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 13,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 45,
+      "iou_score": 0.8985335379339912,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 14,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 64,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 15,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 16,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 17,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 18,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 77,
+      "iou_score": 0.8361045208310735,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 19,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 73,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000643.txt",
+      "line_number": 20,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000643.jpg",
+      "class_id": 39,
+      "iou_score": 0.0,
+      "status": "review"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000650.txt",
+      "line_number": 1,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000650.jpg",
+      "class_id": 15,
+      "iou_score": 0.9481930461703857,
+      "status": "match"
+    },
+    {
+      "annotation_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\labels\\000000000650.txt",
+      "line_number": 2,
+      "image_path": "C:\\Users\\ASUS\\Desktop\\dataset-quality-system\\storage\\extracted\\12\\images\\000000000650.jpg",
+      "class_id": 2,
+      "iou_score": 0.9341579991900386,
+      "status": "match"
+    }
+  ],
+  "recommendations": [
+    "Manually inspect annotations marked for review because their IoU is below threshold."
+  ]
+}

@@ -78,13 +78,13 @@ def show_metrics(report: dict) -> None:
 def show_guided_summary(report: dict) -> None:
     insights = build_report_insights(report)
     st.subheader("What This Report Means")
-    st.markdown(f"<div class='help-box'>{insights['summary']}</div>", unsafe_allow_html=True)
+    st.markdown(f"<div class='help-box' style='color: black;'>{insights['summary']}</div>", unsafe_allow_html=True)
 
     left, right = st.columns([1, 1])
     with left:
         st.write("**Recommended next actions**")
         for index, action in enumerate(insights["action_plan"], start=1):
-            st.markdown(f"<div class='action-box'>{index}. {action}</div>", unsafe_allow_html=True)
+            st.markdown(f"<div class='action-box' style='color: black;'>{index}. {action}</div>", unsafe_allow_html=True)
     with right:
         st.write("**How to read the main numbers**")
         for name, explanation in insights["metric_explanations"]:
